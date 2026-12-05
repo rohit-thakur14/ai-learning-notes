@@ -5,7 +5,9 @@
 
 ### What is a Harness?
     A harness is everything that connects the model to the real world, everything around the model that helps it complete its tasks.
+
 **Made up of**
+   
     - Skills
     - Memory
     - Tools
@@ -14,10 +16,12 @@
     - Context
     - Base system prompt
  
- **Job of a harness**
+**Job of a Harness**
+    
     To give model right context at the right time
 
-**Why you need a harness?**
+**Why you need a Harness?**
+    
     - take action 
     - connect to a specific data
     - Manage contexts to avoid context overflow.
