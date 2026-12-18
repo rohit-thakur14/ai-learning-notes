@@ -4,6 +4,7 @@ Basic Concepts include
  - creating a deep agent
  - adding system prompt 
  - tool calls
+ - MCP
  - Messages, threads and checkpointers
  - Human In the Loop(HITl)
 
